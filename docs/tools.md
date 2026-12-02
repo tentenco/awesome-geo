@@ -76,6 +76,8 @@ Added in the October 2026 sweep of trending GitHub projects active in the previo
   Evidence: community. Published or materially updated: 2026-09-16. Limitations: ~490 stars as reported; metric definitions unaudited.
 - [genpark citation scorer skill](https://github.com/alphaparkinc/genpark-generative-engine-optimization-and-citation-scorer-skill) — Python skill scoring citation visibility in generative answers.
   Evidence: community. Published or materially updated: 2026-10-05. Limitations: very new and low-adoption; scorer validity unevaluated.
+- [Marmalade](https://github.com/AlexjComeau/marmalade) — Local-first CLI and MCP server that repeats buyer questions across seven AI engines, keeps every answer in SQLite, reports a noise band for each score, and includes an AI-crawler site check.
+  Evidence: community. Published or materially updated: 2026-12-01. Limitations: new project (created 2026-11-29); engine calls are paid per answer through Treg, or run through Claude Code, Codex or Gemini CLI on your own plan; scoring methodology unaudited.
 
 ## Independent tool comparisons
 
