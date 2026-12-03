@@ -51,6 +51,7 @@ See the full [measurement framework](measurement.md#vendor-evaluation-questions)
 - [SE Ranking AI Search Toolkit](https://seranking.com/ai-search/) — AI visibility integrated with an SEO suite.
 - [Amplitude AI Visibility](https://amplitude.com/ai-visibility) — Free visibility entry point tied to Amplitude analytics/content workflows.
 - [Contentpen 2.0](https://martechseries.com/predictive-ai/ai-platforms-machine-learning/contentpen-2-0-launches-as-an-all-in-one-seo-aeo-tool-with-ai-visibility-tracking-across-7-ai-engines/) — All-in-one SEO/AEO positioning with visibility tracking across ChatGPT, Google AI, Copilot, Gemini, Perplexity, Grok, and Claude (launch covered 2026-10-05; vendor claims unverified).
+- [Fenn.sh](https://fenn.sh) — Scheduled prompt monitoring across ChatGPT, Claude, Gemini, Perplexity, and Grok with per-answer mentions, competitors, and cited URLs, plus drafted page and schema fixes for gaps (vendor-reported; submitter is the founder).
 
 ## Open-source GEO projects and agent skills
 
