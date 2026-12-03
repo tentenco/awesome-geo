@@ -76,6 +76,8 @@ Added in the October 2026 sweep of trending GitHub projects active in the previo
   Evidence: community. Published or materially updated: 2026-09-16. Limitations: ~490 stars as reported; metric definitions unaudited.
 - [genpark citation scorer skill](https://github.com/alphaparkinc/genpark-generative-engine-optimization-and-citation-scorer-skill) — Python skill scoring citation visibility in generative answers.
   Evidence: community. Published or materially updated: 2026-10-05. Limitations: very new and low-adoption; scorer validity unevaluated.
+- [Search Visibility](https://github.com/shaul1991/search-visibility) — MIT-licensed CLI and local MCP server for auditing crawler access and comparing user-supplied AI answer observations.
+  Evidence: community (project documentation). Materially updated: 2026-12-02. Limitations: citation measurements cover the supplied queries, answers and sources.
 
 ## Independent tool comparisons
 
