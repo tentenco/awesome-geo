@@ -76,6 +76,8 @@ Added in the October 2026 sweep of trending GitHub projects active in the previo
   Evidence: community. Published or materially updated: 2026-09-16. Limitations: ~490 stars as reported; metric definitions unaudited.
 - [genpark citation scorer skill](https://github.com/alphaparkinc/genpark-generative-engine-optimization-and-citation-scorer-skill) — Python skill scoring citation visibility in generative answers.
   Evidence: community. Published or materially updated: 2026-10-05. Limitations: very new and low-adoption; scorer validity unevaluated.
+- [aeo-skills](https://github.com/pengirlchetna/aeo-skills) — MIT-licensed agent skills for Claude Code, Cursor, and Codex: AI-visibility audit, answer monitoring across ChatGPT, Perplexity, Gemini, and AI Overviews, citation-source gap analysis, and page optimization.
+  Evidence: community. Published or materially updated: 2026-12-12. Limitations: new project; low adoption so far; audit outcomes unevaluated.
 
 ## Independent tool comparisons
 
