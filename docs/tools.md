@@ -76,6 +76,8 @@ Added in the October 2026 sweep of trending GitHub projects active in the previo
   Evidence: community. Published or materially updated: 2026-09-16. Limitations: ~490 stars as reported; metric definitions unaudited.
 - [genpark citation scorer skill](https://github.com/alphaparkinc/genpark-generative-engine-optimization-and-citation-scorer-skill) — Python skill scoring citation visibility in generative answers.
   Evidence: community. Published or materially updated: 2026-10-05. Limitations: very new and low-adoption; scorer validity unevaluated.
+- [seo-geo-rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - Six agent skills for SEO and GEO: scored site audit, code fixes on a separate branch, free business directory submissions with consent, content review and monitoring from the user's own data; Python standard library only.
+  Evidence: community. Published or materially updated: 2026-12-13. Limitations: new project (first release 2026-12-13); no independent users reported; effect on rankings or AI citations unaudited.
 
 ## Independent tool comparisons
 
