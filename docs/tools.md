@@ -23,7 +23,7 @@ See the full [measurement framework](measurement.md#vendor-evaluation-questions)
 - [Google Search Console](https://search.google.com/search-console/about) — Search eligibility and performance. A dedicated generative AI report began limited rollout in June 2026.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — Crawl/index data plus AI Performance citations and grounding-query samples in 2026 public preview.
 - [IndexNow](https://www.indexnow.org/) — Open change-notification protocol supported by participating engines.
-- [Schema.org](https://schema.org) — Community vocabulary for structured data; markup must reflect visible facts and does not guarantee citations.
+- [Schema.org](https://schema.org/) — Community vocabulary for structured data; markup must reflect visible facts and does not guarantee citations.
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) — Self-hosted AI-visibility tracker. Review its license, code, provider/API costs, security, and scoring methodology before production use.
 - [Princeton NLP GEO code](https://github.com/GEO-optim/GEO) — Research implementation and benchmark material associated with the foundational GEO work; not a production rank tracker.
 
