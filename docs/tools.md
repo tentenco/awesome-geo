@@ -92,6 +92,7 @@ Added in the October 2026 sweep of trending GitHub projects active in the previo
 - [Wikidata Query Service](https://query.wikidata.org/) — Explore open knowledge-graph entities and identifiers; follow Wikidata sourcing and conflict-of-interest norms when editing.
 - [Google Merchant Center](https://www.google.com/retail/solutions/merchant-center/) — First-party product feeds and commerce data for eligible Google surfaces.
 - [Bing Places for Business](https://www.bingplaces.com/) and [Google Business Profile](https://www.google.com/business/) — Maintain accurate local entity facts.
+- [CodeRed Engine](https://hire.codered-engine.workers.dev/) — Fixed-price audit of one public URL: crawler access, llms.txt, MCP discovery, Markdown negotiation, sitemap and structured data, each with the response as evidence.
 
 ## Verified 2026 launches and major updates
 
