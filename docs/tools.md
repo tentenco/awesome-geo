@@ -23,7 +23,7 @@ See the full [measurement framework](measurement.md#vendor-evaluation-questions)
 - [Google Search Console](https://search.google.com/search-console/about) — Search eligibility and performance. A dedicated generative AI report began limited rollout in June 2026.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — Crawl/index data plus AI Performance citations and grounding-query samples in 2026 public preview.
 - [IndexNow](https://www.indexnow.org/) — Open change-notification protocol supported by participating engines.
-- [Schema.org](https://schema.org/) — Community vocabulary for structured data; markup must reflect visible facts and does not guarantee citations.
+- [Schema.org](https://schema.org) — Community vocabulary for structured data; markup must reflect visible facts and does not guarantee citations.
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) — Self-hosted AI-visibility tracker. Review its license, code, provider/API costs, security, and scoring methodology before production use.
 - [Princeton NLP GEO code](https://github.com/GEO-optim/GEO) — Research implementation and benchmark material associated with the foundational GEO work; not a production rank tracker.
 
@@ -92,6 +92,7 @@ Added in the October 2026 sweep of trending GitHub projects active in the previo
 - [Wikidata Query Service](https://query.wikidata.org/) — Explore open knowledge-graph entities and identifiers; follow Wikidata sourcing and conflict-of-interest norms when editing.
 - [Google Merchant Center](https://www.google.com/retail/solutions/merchant-center/) — First-party product feeds and commerce data for eligible Google surfaces.
 - [Bing Places for Business](https://www.bingplaces.com/) and [Google Business Profile](https://www.google.com/business/) — Maintain accurate local entity facts.
+- [CodeRed Engine](https://hire.codered-engine.workers.dev/) — Fixed-price audit of one public URL: crawler access, llms.txt, MCP discovery, Markdown negotiation, sitemap and structured data, each with the response as evidence.
 
 ## Verified 2026 launches and major updates
 
