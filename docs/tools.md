@@ -26,6 +26,7 @@ See the full [measurement framework](measurement.md#vendor-evaluation-questions)
 - [Schema.org](https://schema.org/) — Community vocabulary for structured data; markup must reflect visible facts and does not guarantee citations.
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) — Self-hosted AI-visibility tracker. Review its license, code, provider/API costs, security, and scoring methodology before production use.
 - [Princeton NLP GEO code](https://github.com/GEO-optim/GEO) — Research implementation and benchmark material associated with the foundational GEO work; not a production rank tracker.
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) — MIT-licensed local MCP server for technical GEO/SEO audits (16 AI crawler `robots.txt` rules, `/llms.txt`, XML sitemap, raw SSR Meta/JSON-LD/headings) with zero API keys required; optional SupaSEO Cloud tools add multi-engine citation tracking.
 
 ## Cross-engine visibility and monitoring
 
