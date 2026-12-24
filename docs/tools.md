@@ -51,6 +51,9 @@ See the full [measurement framework](measurement.md#vendor-evaluation-questions)
 - [SE Ranking AI Search Toolkit](https://seranking.com/ai-search/) — AI visibility integrated with an SEO suite.
 - [Amplitude AI Visibility](https://amplitude.com/ai-visibility) — Free visibility entry point tied to Amplitude analytics/content workflows.
 - [Contentpen 2.0](https://martechseries.com/predictive-ai/ai-platforms-machine-learning/contentpen-2-0-launches-as-an-all-in-one-seo-aeo-tool-with-ai-visibility-tracking-across-7-ai-engines/) — All-in-one SEO/AEO positioning with visibility tracking across ChatGPT, Google AI, Copilot, Gemini, Perplexity, Grok, and Claude (launch covered 2026-10-05; vendor claims unverified).
+- [Am I the Answer](https://amitheanswer.com) — One-off AI visibility audit that puts a local business's customer questions to ChatGPT, Perplexity, Google AI Overviews and Claude and records each answer word for word.
+  Evidence: vendor. Answers are stored with sources and timestamps, each question is run twice per engine, logged out, from the business's market location; results are delivered as a PDF and dashboard.
+  Limitations: one-off audit rather than continuous monitoring; vendor-reported capabilities, no independent audit of results; pricing and privacy are at [amitheanswer.com/pricing](https://amitheanswer.com/pricing) and [amitheanswer.com/privacy](https://amitheanswer.com/privacy). Submitted by the maker; affiliation declared.
 
 ## Open-source GEO projects and agent skills
 
