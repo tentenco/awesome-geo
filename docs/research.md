@@ -39,6 +39,9 @@ These can reveal large-scale patterns but have commercial incentives. Read the m
 - **What Is llms.txt and Does It Work? (depra.ai study mirror)** — Independent India-shopping study finding 53% of cited sites had an `llms.txt` but no evidence any major engine uses it for citation decisions; Google states it ignores the file. Status: independent.
   Published: 2026-09-15. [Mirror](https://dev.to/ifham_baig_2d0ab31dae97b3/what-is-llmstxt-and-does-it-work-1k49)
   Limitations: dev.to mirror of the original depra.ai write-up; domain- and market-specific sample, not a cross-platform causal test.
+- **US Local Healthcare & Beauty AI Search Visibility Benchmarks (2026)** — Open CC-BY-4.0 dataset auditing 580 CMS NPI dental and medical-spa cohorts plus a NYC SoHo luxury facial studio sample across ChatGPT Web and Google Gemini (340 dental practices across 5 markets: 82.6% unmentioned; 240 core med-spa records across 3 markets: 96.25% unmentioned across 5 Miami prompts on both engines; NYC SoHo sample: all 7 clickable ChatGPT link cards across Q1-Q3 and Q5 pointed to Yelp). Status: vendor.
+  Published: 2026-11-29. [Data (Zenodo DOI)](https://doi.org/10.5281/zenodo.25267294) · [Repository](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026)
+  Limitations: vendor-conducted snapshot audits (Nov 25-29, 2026) using fixed 5-prompt panels per market rather than longitudinal randomized logs; commercial operator affiliation disclosed.
 
 ## How to evaluate a GEO study
 
