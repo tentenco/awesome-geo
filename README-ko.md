@@ -12,6 +12,8 @@
 
 최종 검토: **2026-12-30** · [2026년에 달라진 점](docs/2026-landscape.md)
 
+The 2026-12-30 cuts are in the English [tools.md](docs/tools.md) and [timeline](docs/2026-landscape.md). The rest of this translation is the previous text.
+
 ## 시작하기
 
 - **처음 접하시나요?** [실무 플레이북](docs/playbook.md)을 읽어보세요.

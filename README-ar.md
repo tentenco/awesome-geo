@@ -12,6 +12,8 @@
 
 آخر مراجعة: **2026-12-30** · [ما الذي تغير في 2026](docs/2026-landscape.md)
 
+The 2026-12-30 cuts are in the English [tools.md](docs/tools.md) and [timeline](docs/2026-landscape.md). The rest of this translation is the previous text.
+
 ## ابدأ من هنا
 
 - **جديد في هذا المجال؟** اقرأ [دليل الممارسة](docs/playbook.md).
