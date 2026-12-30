@@ -33,6 +33,9 @@ These can reveal large-scale patterns but have commercial incentives. Read the m
 - **Per-engine citation leaders, September 2026 (Ahrefs Brand Radar synthesis)** — Third-party synthesis of Ahrefs data across 3M+ US queries per engine: YouTube leads AI Overviews (22.9%), Reddit leads AI Mode/Gemini/ChatGPT/Perplexity, Amazon tops Copilot. Status: vendor-data synthesis.
   Published: 2026-09-02. [Synthesis](https://netcontentseo.com/article/there-is-no-single-ai-citation-strategy-reddit-leads-four-engines-youtube-leads-ai-overviews-and-amazon-dominates-copilot-1000)
   Limitations: secondary synthesis, not Ahrefs primary output; verify query sets and date windows before quoting per-engine shares.
+- **2026 Year in Review: GEO, AEO and AI Visibility (Geordy)** — Month-by-month log of 128 dated 2026 updates to AI search and AI assistants, each linked to its source and with its own anchor; filters by month and topic. Status: vendor.
+  Published: 2026-12-30. [Year in review](https://geordy.ai/research/ai-visibility-2026)
+  Limitations: compiled and selected by a vendor of AI visibility software; a changelog, not a measurement study. Follow the linked source before quoting an entry.
 - **OtterlyAI AI Citations Report 2026** — Vendor report on citation frequency, third-party authority, and the shift from SEO metrics to entity alignment. Status: vendor.
   Published: 2026. [Report](https://otterly.ai/blog/theaicitationsreport-2026/)
   Limitations: commercially interested sample and methodology; confirm exact publication date and denominators before citing.
