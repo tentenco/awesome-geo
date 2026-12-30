@@ -8,7 +8,9 @@
 
 [English](README.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [العربية](README-ar.md)
 
-最后审查：**2026-08-10** · [2026 年发生了什么变化](docs/2026-landscape.md)
+<p align="center"><img src="assets/hero.jpg" alt="Awesome GEO" width="880"></p>
+
+最后审查：**2026-12-30** · [2026 年发生了什么变化](docs/2026-landscape.md)
 
 ## 从这里开始
 

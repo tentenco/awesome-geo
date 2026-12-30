@@ -6,9 +6,11 @@
 
 > A community-curated, evidence-aware guide to Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), AI search visibility, and the open web.
 
-**[繁體中文](README-zh-TW.md)** · [简体中文](README-zh-CN.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [العربية](README-ar.md)
+[English](README.md) · [繁體中文](README-zh-TW.md) · [简体中文](README-zh-CN.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [العربية](README-ar.md)
 
-Last reviewed: **2026-10-07** · [What changed in 2026](docs/2026-landscape.md)
+<p align="center"><img src="assets/hero.jpg" alt="Engraved plate of a lighthouse beam over an open index" width="880"></p>
+
+Last reviewed: **2026-12-30** · [What changed in 2026](docs/2026-landscape.md)
 
 ## Start here
 
@@ -43,6 +45,8 @@ These are the most consequential changes first published in 2026:
 - **The product category moved from monitoring toward workflows and agents.** Examples include Amplitude's expanded AI Visibility tool, Onclusive GEO Analytics, and Jasper's GEO Agent. These are vendor claims, not independent proof of effectiveness. [Ecosystem details](docs/tools.md#verified-2026-launches-and-major-updates)
 
 Read the dated [2026 landscape and changelog](docs/2026-landscape.md) for the complete timeline and source notes.
+
+On 2026-12-30 the open-source list was opened again. Projects that had stopped in September or October and had almost no adoption were removed, including a citation-scorer repository that now returns 404. Maintained projects were kept without star counts.
 
 ## Official platform resources
 

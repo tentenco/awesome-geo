@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="GEO">
+  <rect width="200" height="200" fill="#f3eee6"/>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <circle cx="100" cy="100" r="68" fill="none" stroke="#1d4e89" stroke-width="1"/>
+  <text x="100" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#1c1a17">GEO</text>
+</svg>

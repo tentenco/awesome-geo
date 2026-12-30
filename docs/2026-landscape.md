@@ -1,6 +1,6 @@
 # GEO/AEO in 2026: verified landscape
 
-Status: living document · Snapshot: 2026-10-07 · Scope: items first published or materially launched in 2026
+Status: living document · Snapshot: 2026-12-30 · Scope: items first published or materially launched in 2026
 
 This page separates dated changes from evergreen advice. Inclusion means the event or publication is relevant and verifiable; it is not an endorsement.
 
@@ -93,16 +93,24 @@ Google's [documentation log](https://developers.google.com/search/updates) recor
 ### October
 
 **2026-10-01 — GEOFlow and yao-geo-skills ship October updates**  
-[GEOFlow](https://github.com/yaojingang/GEOFlow) platform (~3,758 stars) and the [yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) collection (~867 stars) push updates after dense September releases. Evidence class: community. Limitation: release quality and measurement methodology unaudited.
+[GEOFlow](https://github.com/yaojingang/GEOFlow) and [yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) were still moving in December 2026. Evidence class: community. Star counts from October were removed. Measurement methodology remains unaudited.
 
-**2026-10-05 — Contentpen 2.0 launches all-in-one SEO/AEO positioning**  
-[Launch coverage](https://martechseries.com/predictive-ai/ai-platforms-machine-learning/contentpen-2-0-launches-as-an-all-in-one-seo-aeo-tool-with-ai-visibility-tracking-across-7-ai-engines/) describes SEO/GEO scoring plus visibility across ChatGPT, Google AI, Copilot, Gemini, Perplexity, Grok, and Claude. Evidence class: vendor via third-party coverage. Limitation: effectiveness claims unverified.
+**2026-10-05 — Contentpen 2.0 wire story**  
+A third-party launch writeup was removed from the tool list on 2026-12-30. It did not include a method that could be checked.
 
-**2026-10-05 — genpark citation-scorer skill appears**  
-[Skill repo](https://github.com/alphaparkinc/genpark-generative-engine-optimization-and-citation-scorer-skill) offers a Python citation-visibility scorer for generative answers. Evidence class: community. Limitation: very new; scorer validity unevaluated.
+**2026-10-05 — genpark citation-scorer skill**  
+The repository returned HTTP 404 on 2026-12-30 and was removed from the tool list.
 
-**2026-10-07 — eGEOagents and ai-visibility-framework push updates**  
-Content-refactor agents ([eGEOagents](https://github.com/mverab/eGEOagents)) and an open AEO/GEO framework ([ai-visibility-framework](https://github.com/lifebricksglobal/ai-visibility-framework)) show active early-October development. Evidence class: community. Limitation: new projects; outcomes unevaluated.
+**2026-10-07 — early open-source projects**  
+[eGEOagents](https://github.com/mverab/eGEOagents) was still updating on 2026-12-25 and stays. [ai-visibility-framework](https://github.com/lifebricksglobal/ai-visibility-framework) had not moved since 2026-10-07 and was removed, along with other autumn projects that had almost no adoption.
+
+### December
+
+**2026-12-17 — Webflow MCP backup, restore, and audits**  
+Not a search-engine change. Relevant only because some GEO workflows now edit the site through an agent. [Webflow's note](https://webflow.com/updates/mcp-backup-restore-audits). Evidence class: vendor product update.
+
+**2026-12-30 — open-source recheck**  
+GitHub projects from the October sweep were opened again. Maintained work stays in [tools.md](tools.md). Unmaintained projects and one dead repository were removed. Star counts were taken out.
 
 ## Verified product launches and updates
 
