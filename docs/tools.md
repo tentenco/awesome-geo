@@ -26,6 +26,7 @@ See the full [measurement framework](measurement.md#vendor-evaluation-questions)
 - [Schema.org](https://schema.org/) — Community vocabulary for structured data; markup must reflect visible facts and does not guarantee citations.
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) — Self-hosted AI-visibility tracker. Review its license, code, provider/API costs, security, and scoring methodology before production use.
 - [Princeton NLP GEO code](https://github.com/GEO-optim/GEO) — Research implementation and benchmark material associated with the foundational GEO work; not a production rank tracker.
+- [geo-lint](https://github.com/ZYAILLC/geo-lint) — MIT-licensed, zero-dependency Node.js CLI and GitHub Action for checking static HTML readability without JavaScript, `robots.txt` access for 11 global and China crawlers, `/llms.txt`, canonical/`hreflang`, JSON-LD, and XML sitemaps; checks technical crawl/parse prerequisites rather than answer-engine citation share.
 
 ## Cross-engine visibility and monitoring
 
