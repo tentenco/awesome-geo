@@ -96,6 +96,7 @@ Preprints are labelled as such and should not be treated as platform guarantees.
 | Multi-engine enterprise monitoring | Profound, Semrush, Ahrefs, BrightEdge, seoClarity | Compare prompt methodology, geographic coverage, raw evidence, export, and retention. |
 | Mid-market monitoring | Peec AI, Otterly.AI, Scrunch AI, LLMrefs, Rankscale | Verify engines and prompt limits against your actual market. |
 | Technical discovery | Search Console, Bing Webmaster Tools, IndexNow, crawler logs | Establish crawl/index eligibility before buying visibility software. |
+| AI crawler & `llms.txt` validation | [OES DIGITAL AI Bot Checker](https://oesalgo.com/ai-bot-access-checker-hk.html) | Free 13-bot AI crawler `robots.txt` checker and bilingual `llms.txt` generator |
 
 This project does not rank vendors and accepts no paid placement. See the full [tool directory and evaluation checklist](docs/tools.md).
 
