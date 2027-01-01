@@ -62,6 +62,7 @@ Rechecked against GitHub on 2026-12-30. Star counts are omitted. Projects that h
 - [eGEOagents](https://github.com/mverab/eGEOagents) - Agent toolkit for rewriting content toward answer-engine citations. Last push 2026-12-25. Rewrite effectiveness is not audited here.
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) - Self-hosted tracker. Last push 2026-11-05. Read the license, provider costs, and scoring before you deploy it.
 - [Princeton NLP GEO code](https://github.com/GEO-optim/GEO) - Research code for the foundational paper. The repository itself last moved in October 2025. It is not a production rank tracker.
+- [Visora](https://github.com/Mahmodulhb786/visora) - Free AI visibility checker. Score your page for AI search and check AI crawlers in robots.txt. No sign up, runs in browser. Last push 2027-01-01.
 
 ## Independent studies
 
